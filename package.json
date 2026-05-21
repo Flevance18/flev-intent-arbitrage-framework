@@ -1,0 +1,29 @@
+{
+  "name": "flev-intent-arbitrage-framework",
+  "version": "0.1.0",
+  "description": "Simulation-first DeFi intent arbitrage signal framework for safe dashboard integration.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "audit:secrets": "node scripts/audit-secrets.mjs"
+  },
+  "keywords": [
+    "defi",
+    "arbitrage",
+    "intent",
+    "simulation",
+    "typescript",
+    "signal-engine",
+    "base",
+    "web3"
+  ],
+  "devDependencies": {
+    "@types/node": "latest",
+    "tsx": "latest",
+    "typescript": "latest",
+    "vitest": "latest"
+  }
+}

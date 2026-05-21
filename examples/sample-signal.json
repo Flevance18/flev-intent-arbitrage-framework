@@ -1,0 +1,12 @@
+[
+  {
+    "chain": "base",
+    "pair": "WETH/USDC",
+    "intent": "monitor",
+    "spreadBps": 14.2,
+    "confidence": 0.68,
+    "risk": "medium",
+    "mode": "simulation_only",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  }
+]
